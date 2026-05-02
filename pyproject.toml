@@ -1,0 +1,35 @@
+[project]
+name = "quantfolio-qpo"
+version = "0.1.0"
+description = "Quantum Portfolio Optimizer MVP with classical and quantum-style solver benchmarks."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "cvxpy>=1.4",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "plotly>=5.18",
+  "scipy>=1.11",
+  "streamlit>=1.32",
+]
+
+[project.optional-dependencies]
+quantum = [
+  "qiskit>=1.0",
+  "qiskit-aer>=0.14",
+  "qiskit-algorithms>=0.3",
+  "qiskit-optimization>=0.6",
+  "qiskit-finance>=0.4",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

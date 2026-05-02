@@ -1,0 +1,74 @@
+{
+  "retail": {
+    "gross_margin": 0.38,
+    "operating_margin": 0.08,
+    "net_margin": 0.05,
+    "cash_conversion": 0.10,
+    "cash_conversion_cycle": 35,
+    "expense_ratio": 0.86,
+    "revenue_growth": 0.04
+  },
+  "ecommerce": {
+    "gross_margin": 0.45,
+    "operating_margin": 0.10,
+    "net_margin": 0.06,
+    "cash_conversion": 0.09,
+    "cash_conversion_cycle": 28,
+    "expense_ratio": 0.84,
+    "revenue_growth": 0.08
+  },
+  "saas": {
+    "gross_margin": 0.72,
+    "operating_margin": 0.18,
+    "net_margin": 0.12,
+    "cash_conversion": 0.18,
+    "cash_conversion_cycle": 20,
+    "expense_ratio": 0.78,
+    "revenue_growth": 0.10
+  },
+  "agency": {
+    "gross_margin": 0.50,
+    "operating_margin": 0.16,
+    "net_margin": 0.11,
+    "cash_conversion": 0.14,
+    "cash_conversion_cycle": 45,
+    "expense_ratio": 0.80,
+    "revenue_growth": 0.06
+  },
+  "manufacturing": {
+    "gross_margin": 0.32,
+    "operating_margin": 0.11,
+    "net_margin": 0.07,
+    "cash_conversion": 0.08,
+    "cash_conversion_cycle": 60,
+    "expense_ratio": 0.86,
+    "revenue_growth": 0.04
+  },
+  "services": {
+    "gross_margin": 0.56,
+    "operating_margin": 0.18,
+    "net_margin": 0.12,
+    "cash_conversion": 0.15,
+    "cash_conversion_cycle": 35,
+    "expense_ratio": 0.78,
+    "revenue_growth": 0.06
+  },
+  "restaurant": {
+    "gross_margin": 0.34,
+    "operating_margin": 0.09,
+    "net_margin": 0.05,
+    "cash_conversion": 0.10,
+    "cash_conversion_cycle": 18,
+    "expense_ratio": 0.88,
+    "revenue_growth": 0.03
+  },
+  "general_sme": {
+    "gross_margin": 0.45,
+    "operating_margin": 0.14,
+    "net_margin": 0.09,
+    "cash_conversion": 0.12,
+    "cash_conversion_cycle": 40,
+    "expense_ratio": 0.82,
+    "revenue_growth": 0.05
+  }
+}

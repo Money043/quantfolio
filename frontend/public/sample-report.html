@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuantFolio Sample Report</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, Arial, sans-serif;
+        background: #eef3f7;
+        color: #13212e;
+      }
+      .page {
+        max-width: 1060px;
+        margin: 28px auto;
+        background: white;
+        border-radius: 18px;
+        overflow: hidden;
+        box-shadow: 0 18px 50px rgba(31, 48, 68, 0.13);
+      }
+      .hero {
+        padding: 34px 38px;
+        background: linear-gradient(135deg, #123047 0%, #176b5b 100%);
+        color: white;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        padding: 24px 30px;
+      }
+      .box {
+        border: 1px solid #d8dee9;
+        padding: 18px;
+        border-radius: 14px;
+        background: #fff;
+      }
+      .score {
+        font-size: 42px;
+        font-weight: 850;
+        color: #176b5b;
+      }
+      .impact {
+        font-size: 28px;
+        font-weight: 800;
+        color: #176b5b;
+      }
+      .wide {
+        grid-column: 1 / -1;
+      }
+      li {
+        margin: 8px 0;
+      }
+      @media (max-width: 760px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="hero">
+        <h1>Profit Improvement Plan</h1>
+        <p>Sample executive snapshot generated from QuantFolio demo data.</p>
+      </div>
+      <div class="grid">
+        <div class="box">
+          <h2>Overall Business Health</h2>
+          <div class="score">82/100</div>
+          <p><strong>Good</strong> - Growth is healthy, but cash collection and expense discipline need attention.</p>
+        </div>
+        <div class="box">
+          <h2>Estimated Profit Improvement</h2>
+          <div class="impact">₹2.4L/year</div>
+          <p>Realistic impact from vendor savings and admin expense reduction.</p>
+        </div>
+        <div class="box">
+          <h2>Top Problems</h2>
+          <ul>
+            <li>Admin expenses are 14% above benchmark.</li>
+            <li>Cash flow risk likely within 2 months.</li>
+            <li>Marketing spend increased without proportional revenue growth.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h2>Recommended Actions</h2>
+          <ul>
+            <li>Reduce admin expenses by 12% over 30-60 days.</li>
+            <li>Renegotiate vendor costs by 8%.</li>
+            <li>Move marketing budget to measurable campaigns only.</li>
+          </ul>
+        </div>
+        <div class="box wide">
+          <h2>Next 30-Day Action Plan</h2>
+          <ol>
+            <li>Review top recurring vendor contracts.</li>
+            <li>Freeze low-ROI software and contractor spend.</li>
+            <li>Improve collections with shorter payment terms and weekly follow-up.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
